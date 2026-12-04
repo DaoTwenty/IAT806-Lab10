@@ -1,12 +1,12 @@
 # Lab 10 — Designing for Change
 
-In class we took a creature sketch that worked and asked: what happens when it has to change? We cleaned it up with two ideas, and the starter adds a third:
+In class we took a creature sketch that worked and asked: what happens when it has to change? We cleaned it up with two ideas, and we started to add the third one (personalities):
 
-| Idea | In the sketch |
-| --- | --- |
-| **States**: one `state` instead of a pile of true/false variables | the `STATES` list, the `switch` in `update()`, and `show()` |
-| **A target**: the creature is _told_ what to react to, so it doesn't care what it is | `draw()` makes the `target` and hands it to every creature |
-| **Personalities** (new): everything that makes brave and timid creatures different lives in its own class | `personalities.js` |
+| Idea                                                                                                | In the sketch                                               |
+| --------------------------------------------------------------------------------------------------- | ----------------------------------------------------------- |
+| **States**: one `state` instead of a pile of true/false variables                                   | the `STATES` list, the `switch` in `update()`, and `show()` |
+| **A target**: the creature is _told_ what to react to, so it doesn't care what it is                | `draw()` makes the `target` and hands it to every creature  |
+| **Personalities**: everything that makes brave and timid creatures different lives in its own class | `personalities.js`                                          |
 
 In this lab you **add two new behaviours** to the creatures. Each one uses one of the three ideas. They can be very simple.
 
@@ -163,7 +163,10 @@ let mouse = { x: mouseX, y: mouseY };
 
 for (let c of creatures) {
   let target = mouse;
-  if (food !== null && dist(c.x, c.y, food.x, food.y) < dist(c.x, c.y, mouse.x, mouse.y)) {
+  if (
+    food !== null &&
+    dist(c.x, c.y, food.x, food.y) < dist(c.x, c.y, mouse.x, mouse.y)
+  ) {
     target = food;
   }
   c.update(target);
