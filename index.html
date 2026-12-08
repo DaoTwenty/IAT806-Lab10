@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Lab 10</title>
+    <title>Lab 10 (vibe coded)</title>
     <script src="https://cdn.jsdelivr.net/npm/p5@2.3.3/lib/p5.min.js"></script>
     <style>
       body {
@@ -11,16 +11,22 @@
         display: grid;
         place-items: center;
         min-height: 100vh;
-        background: #14161a;
+        background: #10150c;
+      }
+      #sketch-holder {
+        width: min(96vw, 146vh);
       }
     </style>
   </head>
   <body>
-    <!-- sketch.js puts its canvas in here -->
+    <!-- sketch.js puts its canvas and buttons in here -->
     <div id="sketch-holder"></div>
-    <!-- personalities.js has to come before sketch.js -->
+    <!-- sketch.js has to come last -->
     <script src="personalities.js"></script>
     <script src="poop.js"></script>
+    <script src="gas.js"></script>
+    <script src="sound.js"></script>
+    <script src="orchestra.js"></script>
     <script src="sketch.js"></script>
   </body>
 </html>
